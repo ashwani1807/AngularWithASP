@@ -1,0 +1,11 @@
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\AngularWithASP.Server.exe
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\appsettings.json
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\dotnet-tools.json
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\AngularWithASP.Server.dll
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\AngularWithASP.Server.deps.json
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\AngularWithASP.Server.runtimeconfig.json
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\AngularWithASP.Server.pdb
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.SpaProxy.dll
+C:\Users\ashwa\source\repos\AngularWithASP\AngularWithASP.Server\obj\Release\net10.0\PubTmp\Out\Microsoft.OpenApi.dll
